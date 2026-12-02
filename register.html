@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="แบบฟอร์มสมัครสมาชิกเว็บไซต์ My Portfolio" />
+<title>สมัครสมาชิก | My Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+<script src="script.js" defer></script>
+<script src="register.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html">My Portfolio</a>
+<nav class="site-nav" aria-label="เมนูหลัก">
+<a href="index.html#about">เกี่ยวกับฉัน</a><a href="index.html#skills">ทักษะ</a><a href="index.html#projects">ผลงาน</a><a href="index.html#estimator">ประมาณราคา</a><a href="register.html" aria-current="page">สมัครสมาชิก</a>
+</nav>
+<button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">🌙 Dark Mode</button>
+</header>
+<main class="register-main">
+<section class="register-card" aria-labelledby="register-title">
+<div class="register-heading"><p class="eyebrow">JOIN MY PORTFOLIO</p><h1 id="register-title">สมัครสมาชิก</h1><p>กรุณากรอกข้อมูลให้ครบถ้วนในช่องที่มีเครื่องหมาย *</p></div>
+<form class="register-form" id="registerForm">
+<div class="form-group full-width"><label for="fullname">ชื่อ-นามสกุล *</label><input type="text" id="fullname" name="fullname" placeholder="กรอกชื่อและนามสกุล" autocomplete="name" required /></div>
+<div class="form-group"><label for="email">อีเมล *</label><input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required /></div>
+<div class="form-group"><label for="password">รหัสผ่าน *</label><input type="password" id="password" name="password" placeholder="อย่างน้อย 8 ตัวอักษร" minlength="8" autocomplete="new-password" required /></div>
+<div class="form-group"><label for="phone">เบอร์โทรศัพท์ *</label><input type="tel" id="phone" name="phone" placeholder="เช่น 0812345678" pattern="[0-9]{9,10}" autocomplete="tel" required /></div>
+<div class="form-group"><label for="birthdate">วันเดือนปีเกิด *</label><input type="date" id="birthdate" name="birthdate" required /></div>
+<fieldset class="form-group"><legend class="form-label">เพศ *</legend><div class="choice-list"><label><input type="radio" name="gender" value="ชาย" required /> ชาย</label><label><input type="radio" name="gender" value="หญิง" /> หญิง</label><label><input type="radio" name="gender" value="ไม่ระบุ" /> ไม่ระบุ</label></div></fieldset>
+<fieldset class="form-group full-width"><legend class="form-label">งานอดิเรก (เลือกได้มากกว่า 1 ข้อ)</legend><div class="choice-list"><label><input type="checkbox" name="hobbies" value="เล่นเกม" /> เล่นเกม</label><label><input type="checkbox" name="hobbies" value="อ่านหนังสือ" /> อ่านหนังสือ</label><label><input type="checkbox" name="hobbies" value="ฟังเพลง" /> ฟังเพลง</label><label><input type="checkbox" name="hobbies" value="วาดรูป" /> วาดรูป</label><label><input type="checkbox" name="hobbies" value="เขียนโปรแกรม" /> เขียนโปรแกรม</label></div></fieldset>
+<div class="form-group full-width"><label for="education">ระดับการศึกษา *</label><select id="education" name="education" required><option value="">-- กรุณาเลือกระดับการศึกษา --</option><option value="มัธยมศึกษาตอนต้น">มัธยมศึกษาตอนต้น</option><option value="มัธยมศึกษาตอนปลาย">มัธยมศึกษาตอนปลาย</option><option value="ปวช.">ประกาศนียบัตรวิชาชีพ (ปวช.)</option><option value="ปวส.">ประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)</option><option value="ปริญญาตรี">ปริญญาตรี</option><option value="อื่น ๆ">อื่น ๆ</option></select></div>
+<p class="form-note">* ข้อมูลที่มีเครื่องหมายดอกจันจำเป็นต้องกรอก</p>
+<div class="form-actions"><button type="submit">สมัครสมาชิก</button><button type="reset" class="reset-button">ล้างข้อมูล</button></div>
+<p id="registerMessage" role="status" aria-live="polite"></p>
+</form></section></main>
+<footer class="site-footer"><p>My Developer Portfolio</p><p>สร้างด้วย HTML, CSS และ JavaScript</p></footer>
+</body></html>
