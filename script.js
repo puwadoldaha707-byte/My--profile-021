@@ -15,17 +15,16 @@ if (greetingBtn && message) {
 // ==============================
 // 2. ระบบต้อนรับผู้เข้าชมเว็บไซต์
 // ==============================
-let visitorName = prompt('กรุณากรอกชื่อของคุณ');
-
-if (visitorName && visitorName.trim() !== '') {
-    const welcomeMessage = document.createElement('p');
-
-    welcomeMessage.textContent =
-        'ยินดีต้อนรับคุณ ' + visitorName.trim() +
-        ' เข้าสู่เว็บไซต์ Portfolio ของฉัน';
-
-    welcomeMessage.id = 'visitorWelcome';
-    document.body.prepend(welcomeMessage);
+// 2. ระบบต้อนรับผู้เข้าชมเว็บไซต์ (เฉพาะหน้า Portfolio หลัก)
+// ==============================
+if (document.getElementById('greetingBtn')) {
+    let visitorName = prompt('กรุณากรอกชื่อของคุณ');
+    if (visitorName && visitorName.trim() !== '') {
+        const welcomeMessage = document.createElement('p');
+        welcomeMessage.textContent = 'ยินดีต้อนรับคุณ ' + visitorName.trim() + ' เข้าสู่เว็บไซต์ Portfolio ของฉัน';
+        welcomeMessage.id = 'visitorWelcome';
+        document.body.prepend(welcomeMessage);
+    }
 }
 
 
